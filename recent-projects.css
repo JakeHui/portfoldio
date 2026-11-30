@@ -1,0 +1,9 @@
+/* New electronics and vision projects retain the portfolio's existing layout. */
+.recent-project .project-image img,.recent-project .row-image img{object-fit:contain;aspect-ratio:4/3;background:var(--bg)}
+.recent-project .project-image{background:var(--bg)}
+.recent-project .eyebrow{line-height:1.7}
+.recent-gallery .gallery-photo img{object-fit:contain}
+.media-track figcaption,.gallery-grid figcaption{padding:12px 16px;font-size:14px;line-height:1.6;color:var(--muted);background:var(--bg)}
+.media-track figure{align-self:stretch}
+.project-facts dd{font-size:16px}
+@media(max-width:650px){.recent-project .project-image img{height:auto}.featured-year>h3{flex-wrap:wrap;gap:8px 16px}}
