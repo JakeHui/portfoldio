@@ -7,3 +7,6 @@
 .media-track figure{align-self:stretch}
 .project-facts dd{font-size:16px}
 @media(max-width:650px){.recent-project .project-image img{height:auto}.featured-year>h3{flex-wrap:wrap;gap:8px 16px}}
+.video-cover{min-width:0;background:var(--bg)}
+.project-cover-video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:var(--bg)}
+.video-cover:focus-within{outline:2px solid var(--accent);outline-offset:4px}
